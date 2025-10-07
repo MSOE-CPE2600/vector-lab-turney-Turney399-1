@@ -2,7 +2,7 @@
 *  Filename: vect.h
 *  Description: structure definition for vect
 *  Author: Bob Turney adapted from Darrin Rothe
-*  Date: 10/1/2024
+*  Date: 10/1/2024, add some text
 ***********************************************/  
 #ifndef VECT_H
 #define VECT_H
